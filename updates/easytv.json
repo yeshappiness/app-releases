@@ -1,17 +1,17 @@
 {
   "project": "easytv",
   "available": true,
-  "version": "0.7.0",
+  "version": "0.7.1",
   "assets": [
     {
       "platform": "android",
-      "filename": "EasyTV-0.7.0.apk",
-      "url": "https://github.com/yeshappiness/app-releases/releases/download/easytv-v0.7.0/EasyTV-0.7.0.apk",
-      "sha256": "b4da996dfa243d872e8539123027b4083032927bc60b0b93c13da6bddd3c4ddf",
+      "filename": "EasyTV-0.7.1.apk",
+      "url": "https://github.com/yeshappiness/app-releases/releases/download/easytv-v0.7.1/EasyTV-0.7.1.apk",
+      "sha256": "e88d5d47d67babc83d81122cf5857967723c5ceba5b552d519cc453e6d6ff210",
       "size": 12306413
     }
   ],
-  "tag": "easytv-v0.7.0",
+  "tag": "easytv-v0.7.1",
   "prerelease": false,
-  "releaseUrl": "https://github.com/yeshappiness/app-releases/releases/tag/easytv-v0.7.0"
+  "releaseUrl": "https://github.com/yeshappiness/app-releases/releases/tag/easytv-v0.7.1"
 }
