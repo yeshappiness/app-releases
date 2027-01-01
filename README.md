@@ -7,7 +7,7 @@ Official application downloads and release notes. This repository contains distr
 <!-- downloads:start -->
 | Application | Platform | Latest version | Download |
 | --- | --- | --- | --- |
-| [EasyTV](apps/easytv.md) | Android 8.0 or newer | — | Not published |
+| [EasyTV](apps/easytv.md) | Android | — | Not published |
 | [IPTV Player](apps/iptv-player.md) | Windows x64 | — | Not published |
 | [TVH Player](apps/tvh-player.md) | Windows x64 | — | Not published |
 | [Naver Stock Monitor](apps/naver-stock-monitor.md) | Windows x64 | — | Not published |
